@@ -1,0 +1,86 @@
+.container{
+    text-align: center;
+}
+table{
+    margin: auto;
+}
+input{
+    font-size: 30px;
+    border: 3.5px solid black;
+    border-radius: 20px;
+}
+/* button{
+    font-size: 35px;
+    background-color: palevioletred;
+    height: 58px;
+    width: 87px;
+    border-radius:20px ;
+} */
+ button {
+  width: 70px;
+  height: 60px;
+  margin: 10px;
+  font-size: 20px;
+  border: none;
+  border-radius: 15px;
+  background: #e8f403;
+  
+  
+  transition: all 0.2s ease-in-out;
+  cursor: pointer;
+}
+
+button:hover {
+  background:yellow;
+  transform: scale(1.05);
+}
+
+button:active {
+  box-shadow: inset 4px 4px 8px #bebebe,
+              inset -4px -4px 8px #ffffff;
+}
+.calculator{
+    display: inline-block;
+    background-color:palevioletred;
+    padding: 25px;
+    border-radius: 50px;
+}
+.container h1 {
+  margin-bottom: 20px;
+  font-size: 50px;
+  color: #333;
+}
+ body {
+  height: 100vh;
+  background: linear-gradient(135deg, #74ebd5, #acb6e5);
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+ button:nth-child(3),
+button:nth-child(4),  
+button:contains("="),
+button:contains("X"),
+button:contains("/") {
+  background: #ff8a65;
+  color: white;
+}
+@media screen and (max-width: 500px) {
+  .container {
+    width: 90%;
+    padding: 20px;
+  }
+
+  button {
+    width: 50px;
+    height: 50px;
+    margin: 8px;
+    font-size: 18px;
+  }
+
+  #screen {
+    font-size: 20px;
+    height: 50px;
+  }
+}
